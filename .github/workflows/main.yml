@@ -1,6 +1,0 @@
-cd PhotoVoiceAndroid
-git init
-git add .
-git commit -m "PhotoVoice Android"
-git remote add origin <ваш-репозиторий-на-GitHub>
-git push -u origin main
