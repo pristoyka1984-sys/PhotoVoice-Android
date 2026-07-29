@@ -1,0 +1,11 @@
+# For running the (Qt-free) core unit tests on a desktop machine, and for
+# smoke-testing the Kivy UI on a PC before building for Android.
+# Building the actual APK does NOT use this file — Buildozer manages its
+# own toolchain and reads `requirements =` from buildozer.spec instead.
+
+kivy>=2.3,<2.4
+openpyxl>=3.1,<3.2
+vosk>=0.3.45,<0.4
+sounddevice>=0.4,<0.6
+numpy>=1.26,<3.0
+pytest>=8.0,<9.0
